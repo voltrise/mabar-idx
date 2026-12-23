@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#F4F5F7"/>
+  <!-- Garis orbit teknis halus -->
+  <circle cx="320" cy="180" r="145" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="320" cy="180" r="110" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="0" y1="286" x2="640" y2="286" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="0" y1="64" x2="640" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <!-- Diagonal amber strips di latar -->
+  <polygon points="0,310 170,140 200,140 30,310" fill="#F59E0B" opacity="0.28"/>
+  <polygon points="440,220 640,20 640,56 476,220" fill="#F59E0B"/>
+  <polygon points="498,220 640,78 640,94 514,220" fill="#0F172A" opacity="0.12"/>
+
+  <!-- Base Platform Isometrik -->
+  <polygon points="320,165 505,245 320,325 135,245" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="135,245 320,325 320,342 135,262" fill="#CBD5E1" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="505,245 320,325 320,342 505,262" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+  <!-- Grid lantai platform -->
+  <line x1="228" y1="205" x2="412" y2="285" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="412" y1="205" x2="228" y2="285" stroke="#CBD5E1" stroke-width="1"/>
+  <line x1="182" y1="225" x2="366" y2="305" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="458" y1="225" x2="274" y2="305" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Blok Putih Kiri (Gedung Modul) -->
+  <polygon points="225,130 285,156 225,182 165,156" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="165,156 225,182 225,242 165,216" fill="#E2E8F0" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="285,156 225,182 225,242 285,216" fill="#CBD5E1" stroke="#0F172A" stroke-width="2"/>
+  <!-- Aksen jendela cobalt -->
+  <polygon points="178,176 212,191 212,206 178,191" fill="#1E3A8A" stroke="#0F172A" stroke-width="1"/>
+  <polygon points="238,191 272,176 272,191 238,206" fill="#3B82F6" stroke="#0F172A" stroke-width="1"/>
+
+  <!-- Menara Cobalt Tengah -->
+  <polygon points="320,62 372,85 320,108 268,85" fill="#93C5FD" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="268,85 320,108 320,235 268,212" fill="#1E3A8A" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="372,85 320,108 320,235 372,212" fill="#0F172A" stroke="#0F172A" stroke-width="2"/>
+  <!-- Garis jendela amber pada menara -->
+  <polygon points="280,122 308,134 308,144 280,132" fill="#F59E0B" stroke="#0F172A" stroke-width="1"/>
+  <polygon points="280,152 308,164 308,174 280,162" fill="#EFF6FF" stroke="#0F172A" stroke-width="1"/>
+  <polygon points="332,134 360,122 360,132 332,144" fill="#3B82F6"/>
+  <polygon points="332,164 360,152 360,162 332,174" fill="#F59E0B"/>
+
+  <!-- Kubus Amber Utama Kanan -->
+  <polygon points="415,154 468,177 415,200 362,177" fill="#FBBF24" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="362,177 415,200 415,256 362,233" fill="#F59E0B" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="468,177 415,200 415,256 468,233" fill="#B45309" stroke="#0F172A" stroke-width="2"/>
+
+  <!-- Kubus Melayang Kecil Atas Kiri -->
+  <polygon points="168,86 196,98 168,110 140,98" fill="#FBBF24" stroke="#0F172A" stroke-width="1.5"/>
+  <polygon points="140,98 168,110 168,134 140,122" fill="#F59E0B" stroke="#0F172A" stroke-width="1.5"/>
+  <polygon points="196,98 168,110 168,134 196,122" fill="#B45309" stroke="#0F172A" stroke-width="1.5"/>
+
+  <!-- Blok Depan Mini (Walkway) -->
+  <polygon points="320,234 358,250 320,266 282,250" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <polygon points="282,250 320,266 320,282 282,266" fill="#3B82F6" stroke="#0F172A" stroke-width="1.5"/>
+  <polygon points="358,250 320,266 320,282 358,266" fill="#1E3A8A" stroke="#0F172A" stroke-width="1.5"/>
+
+  <!-- Pohon Kubus Geometris -->
+  <polygon points="215,232 232,239 215,246 198,239" fill="#93C5FD" stroke="#0F172A" stroke-width="1.5"/>
+  <polygon points="198,239 215,246 215,260 198,253" fill="#3B82F6" stroke="#0F172A" stroke-width="1.5"/>
+  <polygon points="232,239 215,246 215,260 232,253" fill="#1E3A8A" stroke="#0F172A" stroke-width="1.5"/>
+
+  <!-- Crosshair koordinat kecil -->
+  <path d="M90 88v12M84 94h12M546 254v12M540 260h12" stroke="#0F172A" stroke-width="1.5"/>
+</svg>
